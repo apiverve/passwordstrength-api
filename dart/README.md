@@ -1,6 +1,6 @@
 # Password Strength API - Dart/Flutter Client
 
-Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it.
+Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it. Paid plans also check the password against over 2 billion breached passwords and return how often it has been seen.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_passwordstrength.svg)](https://pub.dev/packages/apiverve_passwordstrength)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_passwordstrength: ^1.2.6
+  apiverve_passwordstrength: ^1.2.7
 ```
 
 Then run:
