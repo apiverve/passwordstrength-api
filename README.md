@@ -1,6 +1,6 @@
 # [Password Strength API](https://apiverve.com/marketplace/passwordstrength?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it.
+Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it. Paid plans also check the password against over 2 billion breached passwords and return how often it has been seen.
 
 The Password Strength API provides a simple, reliable way to integrate password strength functionality into your applications. Built for developers who need production-ready password strength capabilities without the complexity of building from scratch.
 
