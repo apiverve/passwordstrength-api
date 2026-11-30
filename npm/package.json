@@ -1,7 +1,7 @@
 {
   "name": "@apiverve/passwordstrength",
-  "version": "1.2.6",
-  "description": "Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it.",
+  "version": "1.2.7",
+  "description": "Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it. Paid plans also check the password against over 2 billion breached passwords and return how often it has been seen.",
   "main": "index.js",
   "types": "index.d.ts",
   "sideEffects": false,
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
