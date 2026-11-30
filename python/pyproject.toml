@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-passwordstrength"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it."
+description = "Password Strength is a password strength checker API that scores how strong a password is. It returns a strength label and score, a breakdown of the character types used, weak-pattern detection, theoretical entropy in bits, and recommendations to improve it. Paid plans also check the password against over 2 billion breached passwords and return how often it has been seen."
 keywords = ["password strength api", "password strength checker api", "signup password check api", "password strength checker", "check password strength"]
 readme = "README.md"
 requires-python = ">=3.9"
