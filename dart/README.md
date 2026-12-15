@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_passwordstrength: ^1.2.7
+  apiverve_passwordstrength: ^1.2.8
 ```
 
 Then run:
@@ -65,11 +65,14 @@ void main() async {
       "hasRepeatedChars": false
     },
     "recommendations": [
+      "This password has appeared in known data breaches; do not use it",
       "Use at least 12 characters",
       "Add special characters",
       "Avoid sequential characters (e.g. abc, 123)"
     ],
-    "entropyBits": 65.5
+    "entropyBits": 65.5,
+    "breached": true,
+    "breachCount": 1505573
   }
 }
 ```

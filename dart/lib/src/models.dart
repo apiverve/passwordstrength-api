@@ -61,6 +61,8 @@ class PasswordstrengthData {
   PasswordstrengthDataPasswordinfo? passwordInfo;
   List<String>? recommendations;
   num? entropyBits;
+  bool? breached;
+  num? breachCount;
 
   PasswordstrengthData({
     this.strength,
@@ -68,6 +70,8 @@ class PasswordstrengthData {
     this.passwordInfo,
     this.recommendations,
     this.entropyBits,
+    this.breached,
+    this.breachCount,
   });
 
   factory PasswordstrengthData.fromJson(Map<String, dynamic> json) => PasswordstrengthData(
@@ -76,6 +80,8 @@ class PasswordstrengthData {
       passwordInfo: json['passwordInfo'] != null ? PasswordstrengthDataPasswordinfo.fromJson(json['passwordInfo']) : null,
       recommendations: (json['recommendations'] as List?)?.cast<String>(),
       entropyBits: json['entropyBits'],
+      breached: json['breached'],
+      breachCount: json['breachCount'],
     );
 }
 
