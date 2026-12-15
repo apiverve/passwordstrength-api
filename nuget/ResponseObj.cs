@@ -46,6 +46,12 @@ namespace APIVerve.API.PasswordStrength
 
         [JsonProperty("entropyBits")]
         public double? EntropyBits { get; set; }
+
+        [JsonProperty("breached")]
+        public bool? Breached { get; set; }
+
+        [JsonProperty("breachCount")]
+        public long? BreachCount { get; set; }
     }
 
     public partial class PasswordInfo
