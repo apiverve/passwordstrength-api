@@ -30,6 +30,8 @@ declare module '@apiverve/passwordstrength' {
       passwordInfo:    PasswordInfo;
       recommendations: (null | string)[];
       entropyBits:     number | null;
+      breached:        boolean | null;
+      breachCount:     number | null;
   }
   
   interface PasswordInfo {

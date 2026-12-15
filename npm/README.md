@@ -132,11 +132,14 @@ async function makeRequest() {
       "hasRepeatedChars": false
     },
     "recommendations": [
+      "This password has appeared in known data breaches; do not use it",
       "Use at least 12 characters",
       "Add special characters",
       "Avoid sequential characters (e.g. abc, 123)"
     ],
-    "entropyBits": 65.5
+    "entropyBits": 65.5,
+    "breached": true,
+    "breachCount": 1505573
   }
 }
 ```
